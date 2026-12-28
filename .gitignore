@@ -1,0 +1,42 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated batch files
+/jsonl/
+/lite/batches/
+/lite/output/
+/full/batches/
+/full/output/
+
+# Batch state and checkpoints
+batches.pkl
+items_checkpoint.pkl.gz
+
+# Model training artifacts
+checkpoints/
+*.safetensors
+*.gguf
+
+# Hugging Face cache
+.cache/
+
+# macOS
+.DS_Store
+# Private data and model artifacts (portfolio edition)
+products_vectorstore/
+*.sqlite3
+*.parquet
+*.jsonl
+*.pkl
+*.safetensors
+*.bin
