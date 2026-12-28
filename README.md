@@ -641,8 +641,8 @@ Reproducing training and evaluation additionally requires access to the relevant
 ### Installation
 
 ```bash
-git clone https://github.com/ranuga-anthony/PriceLens-Portfolio.git
-cd PriceLens-Portfolio
+git clone https://github.com/ranuga-anthony/PriceLens.git
+cd PriceLens
 uv sync
 ```
 
